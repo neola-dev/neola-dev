@@ -1,16 +1,26 @@
-## Hi there 👋
+## Hi 👋 I'm Neola
 
-<!--
-**neola-dev/neola-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Computer Science Student  
+💻 Solved 300+ DSA problems on LeetCode  
+🧠 Strong in Data Structures & Algorithms  
+🚀 Currently starting project development  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Skills
+- Java
+- Data Structures & Algorithms
+- HTML,CSS,JS
+  
+---
+
+### 📌 Coding Profiles
+- LeetCode: https://leetcode.com/u/Neola_Kellsie/
+- LinkedIn: https://www.linkedin.com/in/neola-kellsie-p-655258291/
+
+---
+
+### 🎯 Current Focus
+- Building real-world projects
+- Improving problem-solving skills
+- Preparing for placements
