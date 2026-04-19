@@ -1,7 +1,7 @@
 ## Hi 👋 I'm Neola
 
 🎓 Computer Science Student  
-💻 Solved 300+ DSA problems on LeetCode  
+💻 Solved 400+ DSA problems on LeetCode  
 🧠 Strong in Data Structures & Algorithms  
 🚀 Currently starting project development  
 
