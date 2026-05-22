@@ -77,6 +77,7 @@ A smart GPS-based travel alert system that helps users avoid missing stops while
 React.js • Google Maps API • Geolocation API
 
 🔗 Live: https://arrivo-alert.vercel.app/
+
 🔗 Code: https://github.com/neola-dev/arrivo/tree/main
 
 ## 🔹 Virelle — Freelancing Platform for Video Editors
