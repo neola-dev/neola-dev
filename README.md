@@ -1,13 +1,13 @@
 # Hi 👋 I'm Neola Kellsie
 
-💻 Third-year Computer Science Engineering student passionate about full-stack development, scalable applications, and problem solving.
+💻 Final-year Computer Science Engineering student passionate about full-stack development, scalable applications, and problem solving.
 
 🚀 I enjoy building real-world products focused on performance, usability, and impactful user experiences.
 
 
 ## 🧠 About Me
 
-- 🏆 Solved 400+ problems on LeetCode
+- 🏆 Solved 500+ problems on LeetCode
 - 🌐 MERN Stack Developer
 - 📱 Interested in scalable web applications & real-time systems
 - 🤖 Worked on AI/ML data analysis projects using Python
