@@ -20,7 +20,6 @@
 - Java
 - JavaScript
 - SQL
-- Python
 
 ### Frontend
 - React.js
@@ -79,22 +78,6 @@ React.js • Google Maps API • Geolocation API
 🔗 Live: https://arrivo-alert.vercel.app/
 
 🔗 Code: https://github.com/neola-dev/arrivo/tree/main
-
-## 🔹 Virelle — Freelancing Platform for Video Editors
-A full-stack collaboration platform connecting clients and editors.
-
-### Features
-- JWT Authentication
-- Real-time messaging
-- Portfolio sharing
-- Escrow-based payments
-- Advanced filtering & search
-
-### Tech Stack
-React.js • Node.js • Express.js • MongoDB
-
-🔗 Code: https://github.com/neola-dev/virelle-platform
-
 
 ## 💼 Experience
 
